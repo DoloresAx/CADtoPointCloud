@@ -1,11 +1,7 @@
 ### stl file example စမ်းရန် အောက်က link မှာ သွားယူပါ။
 
-- [https://grabcad.com/library/l-metal-bracket-1](https://grabcad.com/library/l-metal-bracket-1)
-- [https://grabcad.com/library/stool-mustafa-zorlu-1](https://grabcad.com/library/stool-mustafa-zorlu-1)
-- [https://grabcad.com/library/p80-g19-1](https://grabcad.com/library/p80-g19-1)
-- [https://grabcad.com/library/g45-1](https://grabcad.com/library/g45-1)
-- [https://grabcad.com/library/propeller-2-blade-2](https://grabcad.com/library/propeller-2-blade-2)
-- [https://grabcad.com/library/xk-450-vtol-drone-1](https://grabcad.com/library/xk-450-vtol-drone-1)
+- https://grabcad.com/library/l-metal-bracket-1
+- https://grabcad.com/library/nema-23-stepper-motor-mounting-bracket-high-strength-design-1
 
 
 # Setup

@@ -2,7 +2,7 @@ import open3d as o3d
 import numpy as np
 
 # Step 1: Load STL mesh from CAD export
-mesh_path = r"C:\Users\Administrator\Desktop\GitProject\CADtoPointCloud\stl\gear.stl" 
+mesh_path = r"stl\NEMA 23 Stepper Motor Mounting Bracket - High Strength Design (1).STL" 
 
 
 mesh = o3d.io.read_triangle_mesh(mesh_path)
@@ -17,7 +17,7 @@ mesh.compute_vertex_normals()
 print(f"Mesh loaded: {len(mesh.vertices)} vertices, {len(mesh.triangles)} triangles")
 
 # Step 2: Sample uniform points from mesh surface → Point Cloud
-number_of_points = 10000  # Increase for denser cloud (e.g., 50000); balance density vs. compute time
+number_of_points = 50000  # Increase for denser cloud (e.g., 50000); balance density vs. compute time
 pcd = mesh.sample_points_uniformly(number_of_points=number_of_points)
 
 print(f"Point cloud generated: {len(pcd.points)} points")
